@@ -44,7 +44,8 @@ To update the file after installing something new: `conda env export --no-builds
 
 - Done: data download, cohort, cleaning, probe filtering, clinical table, exploration.
 - Done: MOFA on mRNA + methylation (12 factors); factors compared with clinical variables; survival tests per factor with age, then with age + cytogenetic risk; Kaplan-Meier curves; top genes; robustness checks.
-- Main result so far: one factor (Factor 3, HOXA-cluster program) is associated with survival independent of age, but not independent of cytogenetic risk (see `docs/project_notes.md`).
-- Next: separate Factor 3 from risk group, check stability across random starts, map CpG sites to genes, write the summary.
+- Done: mutation layer (`notebooks/03_mutations.ipynb`): Factor 3 is an NPM1-linked HOX program, Factor 4 goes with RUNX1/TP53, IDH1/IDH2 go with Factor 2.
+- Main result: unsupervised multi-omics recovers known AML biology; Factor 3's survival signal holds after age but is explained by cytogenetic risk and NPM1 (see [`docs/results_summary.md`](docs/results_summary.md)).
+- Next (optional): check Beat AML as an independent cohort (expression only), then final write-up.
 
 Decisions, findings and open items: [`docs/project_notes.md`](docs/project_notes.md).
